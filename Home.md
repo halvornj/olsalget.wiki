@@ -1,8 +1,7 @@
-Welcome to the olsalget wiki!
-TODO:
-remove naboKommuneButtons on click of seTidspunkt.
-add button in naboKommuner to go back home.
-
-add search or dropdown showing all municipalities
-vinmonopolet
-utepils
+Welcome to the olsalget wiki! <br>
+TODO: <br>
+-remove naboKommuneButtons on click of seTidspunkt.<br>
+-add button in naboKommuner to go back home.<br>
+-add search or dropdown showing all municipalities<br>
+-vinmonopolet<br>
+-utepils<br>
